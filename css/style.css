@@ -1,0 +1,204 @@
+body {
+  margin: 0;
+  padding: 0px 10%;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-family: "Fira Sans";
+  height: 100vh;
+  width: 100%;
+  background-color: #f0f0f0;
+}
+
+.nav {
+  padding: 30px 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 700;
+  color: rgba(14, 14, 14, 1);
+}
+.nav-btn {
+  font-weight: 600;
+  width: 100px;
+  color: rgba(0, 106, 80, 1);
+  padding: 10px;
+  border-radius: 10px;
+  border-color: rgba(0, 106, 80, 1);
+  border-width: 1px;
+  cursor: pointer;
+}
+.nav-btn:hover {
+  background-color: rgba(0, 106, 80, 1);
+  color: white;
+}
+
+.hero {
+  background-color: rgba(198, 228, 214, 1);
+  height: 430px;
+  position: relative;
+  border-radius: 10px;
+}
+.hero-text {
+  padding-left: 60px;
+  padding-top: 80px;
+}
+.hero p {
+  font-size: 15px;
+  color: rgba(14, 14, 14, 0.5);
+}
+.hero h1 {
+  font-size: 40px;
+}
+.hero-btn {
+  color: white;
+  background-color: rgba(0, 106, 80, 1);
+  font-size: 18 px;
+  padding: 15px 20px;
+  border-radius: 15px;
+  border-width: 0;
+  cursor: pointer;
+}
+.hero-btn:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid black;
+}
+.hero img {
+  width: 380px;
+  position: absolute;
+  bottom: 80px;
+  right: 10%;
+}
+
+/* Card Items Start  */
+.c1 {
+  margin-top: 140px;
+}
+.c1 h2 {
+  font-size: 35px;
+}
+.card-section {
+  display: flex;
+  margin-bottom: 100px;
+}
+.card {
+  padding-left: 30px;
+  padding-top: 30px;
+  width: 280px;
+  height: 230px;
+  background-color: rgba(255, 255, 255, 1);
+  border-radius: 20px;
+  margin: 10px;
+  border: 0px solid white;
+  cursor: pointer;
+}
+.card:hover {
+  border: 3px solid palevioletred;
+  transition: 0.8s;
+}
+
+.card img {
+  height: auto;
+}
+.c-content {
+}
+.c-content h3 {
+  color: rgba(14, 14, 14, 0.8);
+}
+.c-contents p {
+  font-size: 16px;
+  color: rgba(14, 14, 14, 0.7);
+}
+
+/* Vision Sec Strat  */
+.vision-content h3 {
+  font-size: 30px;
+}
+.vision-card {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+.v-card1 {
+  padding-left: 25px;
+  padding-top: 25px;
+  width: 350px;
+  height: 280px;
+  background-color: rgba(84, 144, 245, 0.2);
+  margin: 15px;
+  border-radius: 10px;
+  border: 2px solid none;
+  cursor: pointer;
+}
+.vision-contents p {
+  color: rgba(14, 14, 14, 0.7);
+}
+.v-card1 button {
+  font-weight: 600;
+  padding: 10px 30px;
+  border-radius: 10px;
+  color: white;
+  background-color: rgba(84, 144, 245, 1);
+  border: 0px solid rgba(84, 144, 245, 1);
+  cursor: pointer;
+}
+.v-card1:hover {
+  border: 3px solid cornflowerblue;
+  transition: 0.05s;
+}
+.v-card2 {
+  background-color: rgba(198, 228, 214, 1);
+}
+.v-card3 {
+  background-color: rgba(247, 235, 207, 1);
+}
+
+.v-card2 button {
+  background-color: rgba(9, 161, 92, 1);
+}
+.v-card3 button {
+  background-color: rgba(255, 194, 57, 1);
+}
+.vision-text {
+  padding-top: 37px;
+  padding-left: 25px;
+}
+.vision-text p {
+  color: rgba(14, 14, 14, 0.7);
+}
+
+.vision-statement {
+  background-color: rgba(255, 255, 255, 1);
+  border-radius: 20px;
+  height: 270px;
+  position: relative;
+}
+.vision-symbol {
+  position: absolute;
+  top: 30px;
+  left: 25px;
+}
+
+.footer {
+  margin-top: 100px;
+
+  height: 150px;
+  background-color: rgba(255, 255, 255, 1);
+
+  padding: 25px 450px;
+  border-radius: 30px;
+}
+.footer h2 {
+  font-size: 32px;
+}
+.social {
+  padding-top: 30px;
+  padding-left: 20px;
+}
+.social a {
+  margin: 10px;
+}
